@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haider Therapist | Revive Your Mind & Body</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f9faf9;
+      color: #333;
+    }
+
+    /* Header / Nav */
+    header {
+      background: linear-gradient(90deg, #0f403d, #2e746f);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    header span {
+      font-size: 1rem;
+      color: #cdebe9;
+      font-style: italic;
+      margin-left: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #cdebe9;
+      border-bottom: 2px solid #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1598463908765-d304b9b08e16?auto=format&fit=crop&w=1600&q=80') center/cover;
+      color: white;
+      text-align: left;
+      padding: 7rem 2rem;
+      box-shadow: inset 0 0 0 2000px rgba(0,0,0,0.45);
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      max-width: 650px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      line-height: 1.8;
+      color: #f0f5f5;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #a7e3df;
+      color: #0c3b3c;
+      padding: 0.9rem 1.8rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1.5rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #7dc9c3;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 3.5rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h3 {
+      color: #0f403d;
+      font-size: 1.9rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    /* About Section */
+    .about {
+      background:#eaf6f5; 
+      border-radius:12px; 
+      padding:2.5rem;
+      margin-bottom:2.5rem;
+      text-align: center;
+    }
+    .about p {
+      font-size:1.1rem;
+      line-height:1.7;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* Why Visit Us Section */
+    .why {
+      background:#f0fcfb; 
+      border-radius:12px; 
+      padding:2rem; 
+      margin-bottom:2.5rem;
+    }
+    .why h3 {
+      text-align:center;
+    }
+    .why-cards {
+      display:flex; 
+      flex-wrap:wrap; 
+      gap:1.5rem; 
+      justify-content:center; 
+      margin-top:1.5rem;
+    }
+    .why-card {
+      flex:1 1 280px; 
+      background:white; 
+      border-radius:10px; 
+      padding:1.2rem; 
+      box-shadow:0 3px 10px rgba(0,0,0,0.07);
+      transition:0.3s;
+      text-align:center;
+    }
+    .why-card:hover {
+      transform:translateY(-5px);
+      box-shadow:0 6px 15px rgba(0,0,0,0.12);
+    }
+    .why-card h4 {
+      margin-bottom:0.5rem;
+      color:#0f403d;
+    }
+    .why-card p {
+      margin:0;
+      font-size:1rem;
+      line-height:1.5;
+    }
+
+    /* Services Section */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: #f7fcfb;
+      border-radius: 10px;
+      padding: 1.7rem;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+      text-align: left;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: #e7f4f2;
+      transform: translateY(-5px);
+    }
+
+    .card h4 {
+      margin-bottom:0.6rem;
+      color:#0f403d;
+    }
+
+    .card p {
+      font-size:1rem;
+      line-height:1.5;
+    }
+
+    /* Contact Section */
+    .contact {
+      background:white; 
+      border-radius:12px; 
+      padding:2rem; 
+      text-align:center;
+      box-shadow:0 3px 15px rgba(0,0,0,0.05);
+    }
+    .contact p {
+      margin:0.6rem 0;
+      font-size:1.05rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f403d;
+      color: white;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 0.95rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        margin-top: 0.8rem;
+      }
+      .hero {
+        padding: 5rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Haider Therapist <span>— Revive Your Mind & Body</span></h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Therapies</a>
+      <a href="#">Why Us</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Experience Healing That Goes Beyond The Surface</h2>
+    <p>Welcome to <strong>Haider Therapist</strong>, a place where recovery meets relaxation.  
+       We combine expert techniques and deep understanding of the human body to help you feel restored, rebalanced, and stronger than ever.  
+       Your wellness journey starts with a single session — let it begin today.</p>
+    <a href="#" class="btn">Book a Session</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h3>About Haider Therapist</h3>
+    <p><strong>Haider Therapist</strong> is your trusted wellness partner in <b>Jutial, Gilgit</b>.  
+       With years of experience in body therapy and recovery methods, we focus on improving both your physical and emotional health.  
+       Each session is personalized to ease pain, melt tension, and restore your confidence and inner calm.  
+       Step into our clinic and experience holistic care designed to rejuvenate your body and mind.</p>
+  </section>
+
+  <!-- Why Visit Us Section -->
+  <section class="why">
+    <h3>Why Visit Us?</h3>
+    <div class="why-cards">
+      <div class="why-card">
+        <h4>🌿 Personalized Care</h4>
+        <p>Every session is designed for your body’s unique needs to achieve real results.</p>
+      </div>
+      <div class="why-card">
+        <h4>💪 Expert Therapists</h4>
+        <p>Years of experience and professional training to guide your wellness journey.</p>
+      </div>
+      <div class="why-card">
+        <h4>🕊️ Peaceful Environment</h4>
+        <p>Relax and recharge in a calm, private, and welcoming space.</p>
+      </div>
+      <div class="why-card">
+        <h4>🧘 Holistic Approach</h4>
+        <p>Focus on mind, body, and energy alignment for full wellness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section>
+    <h3>Our Therapies</h3>
+    <div class="services">
+      <div class="card">
+        <h4>💪 Sports & Deep Tissue Therapy</h4>
+        <p>Relieves muscle tightness, boosts circulation, and restores body strength.</p>
+      </div>
+      <div class="card">
+        <h4>🔥 Hot Stone Massage</h4>
+        <p>Warm stones soothe deep tissues, helping your body release all built-up stress.</p>
+      </div>
+      <div class="card">
+        <h4>🌿 Herbal Oil Massage</h4>
+        <p>Infused natural oils that detoxify, nourish, and re-energize your skin.</p>
+      </div>
+      <div class="card">
+        <h4>🧘 Breath & Mind Therapy</h4>
+        <p>Helps align your breathing and thoughts for complete emotional calmness.</p>
+      </div>
+      <div class="card">
+        <h4>💫 Energy Flow Rebalancing</h4>
+        <p>Restores natural body energy to promote harmony, focus, and clarity.</p>
+      </div>
+      <div class="card">
+        <h4>🌸 Relaxation Therapy</h4>
+        <p>Gentle full-body treatment that leaves you refreshed, light, and peaceful.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h3>Contact Us</h3>
+    <p>📍 <strong>Address:</strong> Jutial, Gilgit</p>
+    <p>📞 <strong>Phone:</strong> 0355 4331043</p>
+    <p>🕒 <strong>Hours:</strong> 10:00 AM – 8:00 PM (Mon–Sat)</p>
+    <p>💬 Ready to take your first step toward balance? Reach out today and feel the difference.</p>
+    <a href="tel:03554331043" class="btn">Call Now</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Haider Therapist | Jutial Gilgit | Wellness • Strength • Renewal</p>
+  </footer>
+
+</body>
+</html>
